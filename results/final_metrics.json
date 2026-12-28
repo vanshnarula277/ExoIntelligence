@@ -1,0 +1,1864 @@
+{
+  "test_n": 808,
+  "positive": 45,
+  "prevalence": 0.055693069306930694,
+  "development_n": 3925,
+  "metrics": {
+    "prevalence": {
+      "n": 808,
+      "positive": 45,
+      "AP": 0.055693069306930694,
+      "ROC_AUC": 0.5,
+      "accuracy": 0.9443069306930693,
+      "precision": 0.0,
+      "recall": 0.0,
+      "F1": 0.0,
+      "confusion_matrix": [
+        [
+          763,
+          0
+        ],
+        [
+          45,
+          0
+        ]
+      ],
+      "FPR": 0.0,
+      "brier": 0.05290746382054483,
+      "log_loss": 0.21746748030835733,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.2,
+          "n": 808,
+          "mean_probability": 0.07347262167589452,
+          "positive_fraction": 0.055693069306930694
+        }
+      ],
+      "raw_threshold": 0.07347262167589454,
+      "operating_recall": 0.0,
+      "operating_FPR": 0.0,
+      "operating_precision": 0.0,
+      "precision90_fixed": null,
+      "precision95_fixed": null,
+      "test_curve_recall_at_precision90": null,
+      "test_curve_recall_at_precision95": null,
+      "subgroups": {
+        "original_label": [
+          {
+            "group": "EB",
+            "n": 169,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          },
+          {
+            "group": "NTP",
+            "n": 562,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          },
+          {
+            "group": "KP",
+            "n": 23,
+            "positive": 23,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.0,
+            "FPR": null
+          },
+          {
+            "group": "FP",
+            "n": 15,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          },
+          {
+            "group": "CP",
+            "n": 22,
+            "positive": 22,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.0,
+            "FPR": null
+          },
+          {
+            "group": "NEB",
+            "n": 17,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          }
+        ],
+        "period_days": [
+          {
+            "group": "2\u2013<5",
+            "n": 149,
+            "positive": 21,
+            "prevalence": 0.14093959731543623,
+            "AP": 0.14093959731543623,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=5",
+            "n": 409,
+            "positive": 18,
+            "prevalence": 0.044009779951100246,
+            "AP": 0.044009779951100246,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "<2",
+            "n": 250,
+            "positive": 6,
+            "prevalence": 0.024,
+            "AP": 0.024,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "depth_ppm": [
+          {
+            "group": ">=5000",
+            "n": 386,
+            "positive": 21,
+            "prevalence": 0.054404145077720206,
+            "AP": 0.054404145077720206,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "<1000",
+            "n": 221,
+            "positive": 8,
+            "prevalence": 0.03619909502262444,
+            "AP": 0.03619909502262444,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "1000\u2013<5000",
+            "n": 201,
+            "positive": 16,
+            "prevalence": 0.07960199004975124,
+            "AP": 0.07960199004975124,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "transits": [
+          {
+            "group": "4\u20139",
+            "n": 171,
+            "positive": 22,
+            "prevalence": 0.1286549707602339,
+            "AP": 0.1286549707602339,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "2\u20133",
+            "n": 360,
+            "positive": 13,
+            "prevalence": 0.03611111111111111,
+            "AP": 0.03611111111111111,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=10",
+            "n": 277,
+            "positive": 10,
+            "prevalence": 0.036101083032490974,
+            "AP": 0.036101083032490974,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "crowdsap": [
+          {
+            "group": "<.8",
+            "n": 142,
+            "positive": 5,
+            "prevalence": 0.035211267605633804,
+            "AP": 0.035211267605633804,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=.8",
+            "n": 666,
+            "positive": 40,
+            "prevalence": 0.06006006006006006,
+            "AP": 0.06006006006006006,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "sector": [
+          {
+            "group": "1\u201317",
+            "n": 284,
+            "positive": 8,
+            "prevalence": 0.028169014084507043,
+            "AP": 0.028169014084507043,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "18\u201334",
+            "n": 254,
+            "positive": 8,
+            "prevalence": 0.031496062992125984,
+            "AP": 0.031496062992125984,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "35\u201351",
+            "n": 214,
+            "positive": 18,
+            "prevalence": 0.08411214953271028,
+            "AP": 0.08411214953271028,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "52\u201367",
+            "n": 56,
+            "positive": 11,
+            "prevalence": 0.19642857142857142,
+            "AP": 0.19642857142857142,
+            "ROC_AUC": 0.5,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ]
+      }
+    },
+    "physical": {
+      "n": 808,
+      "positive": 45,
+      "AP": 0.08457741787723101,
+      "ROC_AUC": 0.689937381680501,
+      "accuracy": 0.9443069306930693,
+      "precision": 0.0,
+      "recall": 0.0,
+      "F1": 0.0,
+      "confusion_matrix": [
+        [
+          763,
+          0
+        ],
+        [
+          45,
+          0
+        ]
+      ],
+      "FPR": 0.0,
+      "brier": 0.05518070837678578,
+      "log_loss": 0.21527090247744804,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.2,
+          "n": 770,
+          "mean_probability": 0.0709237834879138,
+          "positive_fraction": 0.05844155844155844
+        },
+        {
+          "low": 0.2,
+          "high": 0.4,
+          "n": 36,
+          "mean_probability": 0.27249407782188745,
+          "positive_fraction": 0.0
+        },
+        {
+          "low": 0.4,
+          "high": 0.6000000000000001,
+          "n": 2,
+          "mean_probability": 0.464437640662951,
+          "positive_fraction": 0.0
+        }
+      ],
+      "raw_threshold": 5.709519986458194,
+      "operating_recall": 0.0,
+      "operating_FPR": 0.04849279161205767,
+      "operating_precision": 0.0,
+      "precision90_fixed": null,
+      "precision95_fixed": null,
+      "test_curve_recall_at_precision90": null,
+      "test_curve_recall_at_precision95": null,
+      "subgroups": {
+        "original_label": [
+          {
+            "group": "EB",
+            "n": 169,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          },
+          {
+            "group": "NTP",
+            "n": 562,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          },
+          {
+            "group": "KP",
+            "n": 23,
+            "positive": 23,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.0,
+            "FPR": null
+          },
+          {
+            "group": "FP",
+            "n": 15,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          },
+          {
+            "group": "CP",
+            "n": 22,
+            "positive": 22,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.0,
+            "FPR": null
+          },
+          {
+            "group": "NEB",
+            "n": 17,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          }
+        ],
+        "period_days": [
+          {
+            "group": "2\u2013<5",
+            "n": 149,
+            "positive": 21,
+            "prevalence": 0.14093959731543623,
+            "AP": 0.22020390472093085,
+            "ROC_AUC": 0.6986607142857142,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=5",
+            "n": 409,
+            "positive": 18,
+            "prevalence": 0.044009779951100246,
+            "AP": 0.0756674189419478,
+            "ROC_AUC": 0.6949417448138676,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "<2",
+            "n": 250,
+            "positive": 6,
+            "prevalence": 0.024,
+            "AP": 0.03608578192497801,
+            "ROC_AUC": 0.64275956284153,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "depth_ppm": [
+          {
+            "group": ">=5000",
+            "n": 386,
+            "positive": 21,
+            "prevalence": 0.054404145077720206,
+            "AP": 0.07364101253970794,
+            "ROC_AUC": 0.6500978473581214,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "<1000",
+            "n": 221,
+            "positive": 8,
+            "prevalence": 0.03619909502262444,
+            "AP": 0.13801097745574448,
+            "ROC_AUC": 0.7869718309859155,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "1000\u2013<5000",
+            "n": 201,
+            "positive": 16,
+            "prevalence": 0.07960199004975124,
+            "AP": 0.14907641839995403,
+            "ROC_AUC": 0.6523648648648649,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "transits": [
+          {
+            "group": "4\u20139",
+            "n": 171,
+            "positive": 22,
+            "prevalence": 0.1286549707602339,
+            "AP": 0.2015969461943409,
+            "ROC_AUC": 0.7028676021964613,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "2\u20133",
+            "n": 360,
+            "positive": 13,
+            "prevalence": 0.03611111111111111,
+            "AP": 0.07047185183174585,
+            "ROC_AUC": 0.727333185546442,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=10",
+            "n": 277,
+            "positive": 10,
+            "prevalence": 0.036101083032490974,
+            "AP": 0.050916727095713044,
+            "ROC_AUC": 0.645692883895131,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "crowdsap": [
+          {
+            "group": "<.8",
+            "n": 142,
+            "positive": 5,
+            "prevalence": 0.035211267605633804,
+            "AP": 0.08582051542577859,
+            "ROC_AUC": 0.7737226277372262,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=.8",
+            "n": 666,
+            "positive": 40,
+            "prevalence": 0.06006006006006006,
+            "AP": 0.08864863750872602,
+            "ROC_AUC": 0.6805511182108626,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "sector": [
+          {
+            "group": "1\u201317",
+            "n": 284,
+            "positive": 8,
+            "prevalence": 0.028169014084507043,
+            "AP": 0.0408097374864624,
+            "ROC_AUC": 0.6290760869565217,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "18\u201334",
+            "n": 254,
+            "positive": 8,
+            "prevalence": 0.031496062992125984,
+            "AP": 0.05489064312545852,
+            "ROC_AUC": 0.6646341463414633,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "35\u201351",
+            "n": 214,
+            "positive": 18,
+            "prevalence": 0.08411214953271028,
+            "AP": 0.15009991636693362,
+            "ROC_AUC": 0.7267573696145124,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "52\u201367",
+            "n": 56,
+            "positive": 11,
+            "prevalence": 0.19642857142857142,
+            "AP": 0.29826909129871504,
+            "ROC_AUC": 0.7070707070707071,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ]
+      }
+    },
+    "logistic": {
+      "n": 808,
+      "positive": 45,
+      "AP": 0.3128089239318321,
+      "ROC_AUC": 0.8726955002184359,
+      "accuracy": 0.9331683168316832,
+      "precision": 0.37142857142857144,
+      "recall": 0.28888888888888886,
+      "F1": 0.325,
+      "confusion_matrix": [
+        [
+          741,
+          22
+        ],
+        [
+          32,
+          13
+        ]
+      ],
+      "FPR": 0.028833551769331587,
+      "brier": 0.04819248268073581,
+      "log_loss": 0.1716024973498437,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.2,
+          "n": 718,
+          "mean_probability": 0.030323376146970827,
+          "positive_fraction": 0.025069637883008356
+        },
+        {
+          "low": 0.2,
+          "high": 0.4,
+          "n": 43,
+          "mean_probability": 0.29290502172116967,
+          "positive_fraction": 0.27906976744186046
+        },
+        {
+          "low": 0.4,
+          "high": 0.6000000000000001,
+          "n": 23,
+          "mean_probability": 0.49879622738990553,
+          "positive_fraction": 0.17391304347826086
+        },
+        {
+          "low": 0.6000000000000001,
+          "high": 0.8,
+          "n": 24,
+          "mean_probability": 0.686243560411827,
+          "positive_fraction": 0.4583333333333333
+        }
+      ],
+      "raw_threshold": 0.509196430345673,
+      "operating_recall": 0.4888888888888889,
+      "operating_FPR": 0.05897771952817824,
+      "operating_precision": 0.3283582089552239,
+      "precision90_fixed": null,
+      "precision95_fixed": null,
+      "test_curve_recall_at_precision90": null,
+      "test_curve_recall_at_precision95": null,
+      "subgroups": {
+        "original_label": [
+          {
+            "group": "EB",
+            "n": 169,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.01775147928994083
+          },
+          {
+            "group": "NTP",
+            "n": 562,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.017793594306049824
+          },
+          {
+            "group": "KP",
+            "n": 23,
+            "positive": 23,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.21739130434782608,
+            "FPR": null
+          },
+          {
+            "group": "FP",
+            "n": 15,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.26666666666666666
+          },
+          {
+            "group": "CP",
+            "n": 22,
+            "positive": 22,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.36363636363636365,
+            "FPR": null
+          },
+          {
+            "group": "NEB",
+            "n": 17,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.29411764705882354
+          }
+        ],
+        "period_days": [
+          {
+            "group": "2\u2013<5",
+            "n": 149,
+            "positive": 21,
+            "prevalence": 0.14093959731543623,
+            "AP": 0.5307838798569693,
+            "ROC_AUC": 0.8701636904761905,
+            "recall": 0.42857142857142855,
+            "FPR": 0.078125
+          },
+          {
+            "group": ">=5",
+            "n": 409,
+            "positive": 18,
+            "prevalence": 0.044009779951100246,
+            "AP": 0.215510601747957,
+            "ROC_AUC": 0.7666950838306337,
+            "recall": 0.05555555555555555,
+            "FPR": 0.0076726342710997444
+          },
+          {
+            "group": "<2",
+            "n": 250,
+            "positive": 6,
+            "prevalence": 0.024,
+            "AP": 0.2069150625754399,
+            "ROC_AUC": 0.9269125683060109,
+            "recall": 0.5,
+            "FPR": 0.036885245901639344
+          }
+        ],
+        "depth_ppm": [
+          {
+            "group": ">=5000",
+            "n": 386,
+            "positive": 21,
+            "prevalence": 0.054404145077720206,
+            "AP": 0.40260890187696274,
+            "ROC_AUC": 0.917286366601435,
+            "recall": 0.14285714285714285,
+            "FPR": 0.0136986301369863
+          },
+          {
+            "group": "<1000",
+            "n": 221,
+            "positive": 8,
+            "prevalence": 0.03619909502262444,
+            "AP": 0.24005176894701544,
+            "ROC_AUC": 0.897300469483568,
+            "recall": 0.5,
+            "FPR": 0.046948356807511735
+          },
+          {
+            "group": "1000\u2013<5000",
+            "n": 201,
+            "positive": 16,
+            "prevalence": 0.07960199004975124,
+            "AP": 0.41195603330487357,
+            "ROC_AUC": 0.8050675675675676,
+            "recall": 0.375,
+            "FPR": 0.03783783783783784
+          }
+        ],
+        "transits": [
+          {
+            "group": "4\u20139",
+            "n": 171,
+            "positive": 22,
+            "prevalence": 0.1286549707602339,
+            "AP": 0.47176846946138346,
+            "ROC_AUC": 0.8416717510677243,
+            "recall": 0.4090909090909091,
+            "FPR": 0.087248322147651
+          },
+          {
+            "group": "2\u20133",
+            "n": 360,
+            "positive": 13,
+            "prevalence": 0.03611111111111111,
+            "AP": 0.1899492313446463,
+            "ROC_AUC": 0.7277765462203502,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=10",
+            "n": 277,
+            "positive": 10,
+            "prevalence": 0.036101083032490974,
+            "AP": 0.282528247078332,
+            "ROC_AUC": 0.9389513108614231,
+            "recall": 0.4,
+            "FPR": 0.033707865168539325
+          }
+        ],
+        "crowdsap": [
+          {
+            "group": "<.8",
+            "n": 142,
+            "positive": 5,
+            "prevalence": 0.035211267605633804,
+            "AP": 0.16545311268715523,
+            "ROC_AUC": 0.7693430656934306,
+            "recall": 0.0,
+            "FPR": 0.014598540145985401
+          },
+          {
+            "group": ">=.8",
+            "n": 666,
+            "positive": 40,
+            "prevalence": 0.06006006006006006,
+            "AP": 0.3462336517489089,
+            "ROC_AUC": 0.8867811501597445,
+            "recall": 0.325,
+            "FPR": 0.03194888178913738
+          }
+        ],
+        "sector": [
+          {
+            "group": "1\u201317",
+            "n": 284,
+            "positive": 8,
+            "prevalence": 0.028169014084507043,
+            "AP": 0.3697206016589276,
+            "ROC_AUC": 0.8709239130434782,
+            "recall": 0.625,
+            "FPR": 0.043478260869565216
+          },
+          {
+            "group": "18\u201334",
+            "n": 254,
+            "positive": 8,
+            "prevalence": 0.031496062992125984,
+            "AP": 0.27044214293479657,
+            "ROC_AUC": 0.8521341463414633,
+            "recall": 0.375,
+            "FPR": 0.024390243902439025
+          },
+          {
+            "group": "35\u201351",
+            "n": 214,
+            "positive": 18,
+            "prevalence": 0.08411214953271028,
+            "AP": 0.5183073638569757,
+            "ROC_AUC": 0.9036281179138322,
+            "recall": 0.2222222222222222,
+            "FPR": 0.01020408163265306
+          },
+          {
+            "group": "52\u201367",
+            "n": 56,
+            "positive": 11,
+            "prevalence": 0.19642857142857142,
+            "AP": 0.43120738910212597,
+            "ROC_AUC": 0.8242424242424243,
+            "recall": 0.09090909090909091,
+            "FPR": 0.044444444444444446
+          }
+        ]
+      }
+    },
+    "lightgbm": {
+      "n": 808,
+      "positive": 45,
+      "AP": 0.614741895400543,
+      "ROC_AUC": 0.9600990243192079,
+      "accuracy": 0.9566831683168316,
+      "precision": 0.6086956521739131,
+      "recall": 0.6222222222222222,
+      "F1": 0.6153846153846154,
+      "confusion_matrix": [
+        [
+          745,
+          18
+        ],
+        [
+          17,
+          28
+        ]
+      ],
+      "FPR": 0.023591087811271297,
+      "brier": 0.03239394353322663,
+      "log_loss": 0.11964472107801458,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.2,
+          "n": 751,
+          "mean_probability": 0.01523654192712703,
+          "positive_fraction": 0.014647137150466045
+        },
+        {
+          "low": 0.2,
+          "high": 0.4,
+          "n": 8,
+          "mean_probability": 0.26931430061433564,
+          "positive_fraction": 0.5
+        },
+        {
+          "low": 0.4,
+          "high": 0.6000000000000001,
+          "n": 6,
+          "mean_probability": 0.4918180105599377,
+          "positive_fraction": 0.5
+        },
+        {
+          "low": 0.6000000000000001,
+          "high": 0.8,
+          "n": 12,
+          "mean_probability": 0.7086877302476323,
+          "positive_fraction": 0.4166666666666667
+        },
+        {
+          "low": 0.8,
+          "high": 1.0,
+          "n": 31,
+          "mean_probability": 0.8896987432844365,
+          "positive_fraction": 0.7096774193548387
+        }
+      ],
+      "raw_threshold": 0.36634339905492763,
+      "operating_recall": 0.7555555555555555,
+      "operating_FPR": 0.03407601572739188,
+      "operating_precision": 0.5666666666666667,
+      "precision90_fixed": {
+        "threshold": 0.9304001955001675,
+        "predicted_positive": 21,
+        "precision": 0.8095238095238095,
+        "recall": 0.37777777777777777,
+        "FPR": 0.005242463958060288
+      },
+      "precision95_fixed": {
+        "threshold": 0.9845129787612217,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "FPR": 0.0
+      },
+      "test_curve_recall_at_precision90": null,
+      "test_curve_recall_at_precision95": null,
+      "subgroups": {
+        "original_label": [
+          {
+            "group": "EB",
+            "n": 169,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.01775147928994083
+          },
+          {
+            "group": "NTP",
+            "n": 562,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.008896797153024912
+          },
+          {
+            "group": "KP",
+            "n": 23,
+            "positive": 23,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.6521739130434783,
+            "FPR": null
+          },
+          {
+            "group": "FP",
+            "n": 15,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.4666666666666667
+          },
+          {
+            "group": "CP",
+            "n": 22,
+            "positive": 22,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.5909090909090909,
+            "FPR": null
+          },
+          {
+            "group": "NEB",
+            "n": 17,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.17647058823529413
+          }
+        ],
+        "period_days": [
+          {
+            "group": "2\u2013<5",
+            "n": 149,
+            "positive": 21,
+            "prevalence": 0.14093959731543623,
+            "AP": 0.8290464246356912,
+            "ROC_AUC": 0.9825148809523809,
+            "recall": 0.9047619047619048,
+            "FPR": 0.0625
+          },
+          {
+            "group": ">=5",
+            "n": 409,
+            "positive": 18,
+            "prevalence": 0.044009779951100246,
+            "AP": 0.42243969113390306,
+            "ROC_AUC": 0.9218527990906508,
+            "recall": 0.3333333333333333,
+            "FPR": 0.015345268542199489
+          },
+          {
+            "group": "<2",
+            "n": 250,
+            "positive": 6,
+            "prevalence": 0.024,
+            "AP": 0.401984126984127,
+            "ROC_AUC": 0.9781420765027322,
+            "recall": 0.5,
+            "FPR": 0.01639344262295082
+          }
+        ],
+        "depth_ppm": [
+          {
+            "group": ">=5000",
+            "n": 386,
+            "positive": 21,
+            "prevalence": 0.054404145077720206,
+            "AP": 0.7160733701677182,
+            "ROC_AUC": 0.9752120026092629,
+            "recall": 0.7142857142857143,
+            "FPR": 0.021917808219178082
+          },
+          {
+            "group": "<1000",
+            "n": 221,
+            "positive": 8,
+            "prevalence": 0.03619909502262444,
+            "AP": 0.5216089466089466,
+            "ROC_AUC": 0.9753521126760563,
+            "recall": 0.625,
+            "FPR": 0.018779342723004695
+          },
+          {
+            "group": "1000\u2013<5000",
+            "n": 201,
+            "positive": 16,
+            "prevalence": 0.07960199004975124,
+            "AP": 0.5485683877555911,
+            "ROC_AUC": 0.9131756756756757,
+            "recall": 0.5,
+            "FPR": 0.032432432432432434
+          }
+        ],
+        "transits": [
+          {
+            "group": "4\u20139",
+            "n": 171,
+            "positive": 22,
+            "prevalence": 0.1286549707602339,
+            "AP": 0.7113457624487378,
+            "ROC_AUC": 0.9618669920683343,
+            "recall": 0.8181818181818182,
+            "FPR": 0.06711409395973154
+          },
+          {
+            "group": "2\u20133",
+            "n": 360,
+            "positive": 13,
+            "prevalence": 0.03611111111111111,
+            "AP": 0.4736291363685706,
+            "ROC_AUC": 0.9111061848814009,
+            "recall": 0.23076923076923078,
+            "FPR": 0.005763688760806916
+          },
+          {
+            "group": ">=10",
+            "n": 277,
+            "positive": 10,
+            "prevalence": 0.036101083032490974,
+            "AP": 0.6757509157509156,
+            "ROC_AUC": 0.9835205992509363,
+            "recall": 0.7,
+            "FPR": 0.02247191011235955
+          }
+        ],
+        "crowdsap": [
+          {
+            "group": "<.8",
+            "n": 142,
+            "positive": 5,
+            "prevalence": 0.035211267605633804,
+            "AP": 0.5510335917312661,
+            "ROC_AUC": 0.9211678832116789,
+            "recall": 0.6,
+            "FPR": 0.029197080291970802
+          },
+          {
+            "group": ">=.8",
+            "n": 666,
+            "positive": 40,
+            "prevalence": 0.06006006006006006,
+            "AP": 0.6409544179353356,
+            "ROC_AUC": 0.9658146964856231,
+            "recall": 0.625,
+            "FPR": 0.022364217252396165
+          }
+        ],
+        "sector": [
+          {
+            "group": "1\u201317",
+            "n": 284,
+            "positive": 8,
+            "prevalence": 0.028169014084507043,
+            "AP": 0.760437430786268,
+            "ROC_AUC": 0.9601449275362319,
+            "recall": 0.875,
+            "FPR": 0.025362318840579712
+          },
+          {
+            "group": "18\u201334",
+            "n": 254,
+            "positive": 8,
+            "prevalence": 0.031496062992125984,
+            "AP": 0.5577436979335714,
+            "ROC_AUC": 0.9527439024390244,
+            "recall": 0.625,
+            "FPR": 0.024390243902439025
+          },
+          {
+            "group": "35\u201351",
+            "n": 214,
+            "positive": 18,
+            "prevalence": 0.08411214953271028,
+            "AP": 0.8114636391663997,
+            "ROC_AUC": 0.9736394557823129,
+            "recall": 0.5555555555555556,
+            "FPR": 0.01020408163265306
+          },
+          {
+            "group": "52\u201367",
+            "n": 56,
+            "positive": 11,
+            "prevalence": 0.19642857142857142,
+            "AP": 0.6743877194200865,
+            "ROC_AUC": 0.9313131313131313,
+            "recall": 0.5454545454545454,
+            "FPR": 0.06666666666666667
+          }
+        ]
+      }
+    },
+    "cnn": {
+      "n": 808,
+      "positive": 45,
+      "AP": 0.0882753602491157,
+      "ROC_AUC": 0.6977137032182904,
+      "accuracy": 0.9443069306930693,
+      "precision": 0.0,
+      "recall": 0.0,
+      "F1": 0.0,
+      "confusion_matrix": [
+        [
+          763,
+          0
+        ],
+        [
+          45,
+          0
+        ]
+      ],
+      "FPR": 0.0,
+      "brier": 0.052245113013684924,
+      "log_loss": 0.26447744824519653,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.2,
+          "n": 806,
+          "mean_probability": 0.08190084611630787,
+          "positive_fraction": 0.05583126550868486
+        },
+        {
+          "low": 0.2,
+          "high": 0.4,
+          "n": 2,
+          "mean_probability": 0.23479162199102832,
+          "positive_fraction": 0.0
+        }
+      ],
+      "raw_threshold": -1.4113074938456218,
+      "operating_recall": 0.022222222222222223,
+      "operating_FPR": 0.04193971166448231,
+      "operating_precision": 0.030303030303030304,
+      "precision90_fixed": null,
+      "precision95_fixed": null,
+      "test_curve_recall_at_precision90": null,
+      "test_curve_recall_at_precision95": null,
+      "subgroups": {
+        "original_label": [
+          {
+            "group": "EB",
+            "n": 169,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          },
+          {
+            "group": "NTP",
+            "n": 562,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          },
+          {
+            "group": "KP",
+            "n": 23,
+            "positive": 23,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.0,
+            "FPR": null
+          },
+          {
+            "group": "FP",
+            "n": 15,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          },
+          {
+            "group": "CP",
+            "n": 22,
+            "positive": 22,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.0,
+            "FPR": null
+          },
+          {
+            "group": "NEB",
+            "n": 17,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.0
+          }
+        ],
+        "period_days": [
+          {
+            "group": "2\u2013<5",
+            "n": 149,
+            "positive": 21,
+            "prevalence": 0.14093959731543623,
+            "AP": 0.33930242837340907,
+            "ROC_AUC": 0.8039434523809523,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=5",
+            "n": 409,
+            "positive": 18,
+            "prevalence": 0.044009779951100246,
+            "AP": 0.05229381307176746,
+            "ROC_AUC": 0.538647342995169,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "<2",
+            "n": 250,
+            "positive": 6,
+            "prevalence": 0.024,
+            "AP": 0.17012356159215242,
+            "ROC_AUC": 0.9344262295081966,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "depth_ppm": [
+          {
+            "group": ">=5000",
+            "n": 386,
+            "positive": 21,
+            "prevalence": 0.054404145077720206,
+            "AP": 0.2360992940199833,
+            "ROC_AUC": 0.8883235485975212,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "<1000",
+            "n": 221,
+            "positive": 8,
+            "prevalence": 0.03619909502262444,
+            "AP": 0.05124726924262528,
+            "ROC_AUC": 0.6349765258215962,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "1000\u2013<5000",
+            "n": 201,
+            "positive": 16,
+            "prevalence": 0.07960199004975124,
+            "AP": 0.09003338154747846,
+            "ROC_AUC": 0.552027027027027,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "transits": [
+          {
+            "group": "4\u20139",
+            "n": 171,
+            "positive": 22,
+            "prevalence": 0.1286549707602339,
+            "AP": 0.21699066680722345,
+            "ROC_AUC": 0.7278828553996339,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "2\u20133",
+            "n": 360,
+            "positive": 13,
+            "prevalence": 0.03611111111111111,
+            "AP": 0.046929334110851394,
+            "ROC_AUC": 0.5433385058745289,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=10",
+            "n": 277,
+            "positive": 10,
+            "prevalence": 0.036101083032490974,
+            "AP": 0.2568824055443774,
+            "ROC_AUC": 0.9149812734082396,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "crowdsap": [
+          {
+            "group": "<.8",
+            "n": 142,
+            "positive": 5,
+            "prevalence": 0.035211267605633804,
+            "AP": 0.1047889102601465,
+            "ROC_AUC": 0.6802919708029198,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=.8",
+            "n": 666,
+            "positive": 40,
+            "prevalence": 0.06006006006006006,
+            "AP": 0.09216245841431944,
+            "ROC_AUC": 0.6951277955271565,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ],
+        "sector": [
+          {
+            "group": "1\u201317",
+            "n": 284,
+            "positive": 8,
+            "prevalence": 0.028169014084507043,
+            "AP": 0.04636532511136235,
+            "ROC_AUC": 0.6467391304347826,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "18\u201334",
+            "n": 254,
+            "positive": 8,
+            "prevalence": 0.031496062992125984,
+            "AP": 0.062518384239585,
+            "ROC_AUC": 0.7123983739837398,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "35\u201351",
+            "n": 214,
+            "positive": 18,
+            "prevalence": 0.08411214953271028,
+            "AP": 0.12706471936062474,
+            "ROC_AUC": 0.6697845804988662,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": "52\u201367",
+            "n": 56,
+            "positive": 11,
+            "prevalence": 0.19642857142857142,
+            "AP": 0.5729280956553684,
+            "ROC_AUC": 0.8404040404040404,
+            "recall": 0.0,
+            "FPR": 0.0
+          }
+        ]
+      }
+    },
+    "fusion": {
+      "n": 808,
+      "positive": 45,
+      "AP": 0.298717992673094,
+      "ROC_AUC": 0.854346876365225,
+      "accuracy": 0.9344059405940595,
+      "precision": 0.3888888888888889,
+      "recall": 0.3111111111111111,
+      "F1": 0.345679012345679,
+      "confusion_matrix": [
+        [
+          741,
+          22
+        ],
+        [
+          31,
+          14
+        ]
+      ],
+      "FPR": 0.028833551769331587,
+      "brier": 0.04850096498196229,
+      "log_loss": 0.1848607043604265,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.2,
+          "n": 702,
+          "mean_probability": 0.023074254662715864,
+          "positive_fraction": 0.022792022792022793
+        },
+        {
+          "low": 0.2,
+          "high": 0.4,
+          "n": 50,
+          "mean_probability": 0.29367112708253845,
+          "positive_fraction": 0.16
+        },
+        {
+          "low": 0.4,
+          "high": 0.6000000000000001,
+          "n": 35,
+          "mean_probability": 0.4924264046270006,
+          "positive_fraction": 0.34285714285714286
+        },
+        {
+          "low": 0.6000000000000001,
+          "high": 0.8,
+          "n": 21,
+          "mean_probability": 0.6750852697776599,
+          "positive_fraction": 0.42857142857142855
+        }
+      ],
+      "raw_threshold": -2.4777196248372397,
+      "operating_recall": 0.4888888888888889,
+      "operating_FPR": 0.04980340760157274,
+      "operating_precision": 0.36666666666666664,
+      "precision90_fixed": {
+        "threshold": -0.6320277551809946,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "FPR": 0.0
+      },
+      "precision95_fixed": {
+        "threshold": -0.6320277551809946,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "FPR": 0.0
+      },
+      "test_curve_recall_at_precision90": null,
+      "test_curve_recall_at_precision95": null,
+      "subgroups": {
+        "original_label": [
+          {
+            "group": "EB",
+            "n": 169,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.03550295857988166
+          },
+          {
+            "group": "NTP",
+            "n": 562,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.012455516014234875
+          },
+          {
+            "group": "KP",
+            "n": 23,
+            "positive": 23,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.2608695652173913,
+            "FPR": null
+          },
+          {
+            "group": "FP",
+            "n": 15,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.2
+          },
+          {
+            "group": "CP",
+            "n": 22,
+            "positive": 22,
+            "prevalence": 1.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": 0.36363636363636365,
+            "FPR": null
+          },
+          {
+            "group": "NEB",
+            "n": 17,
+            "positive": 0,
+            "prevalence": 0.0,
+            "AP": null,
+            "ROC_AUC": null,
+            "recall": null,
+            "FPR": 0.35294117647058826
+          }
+        ],
+        "period_days": [
+          {
+            "group": "2\u2013<5",
+            "n": 149,
+            "positive": 21,
+            "prevalence": 0.14093959731543623,
+            "AP": 0.49976995644191635,
+            "ROC_AUC": 0.8746279761904762,
+            "recall": 0.47619047619047616,
+            "FPR": 0.1015625
+          },
+          {
+            "group": ">=5",
+            "n": 409,
+            "positive": 18,
+            "prevalence": 0.044009779951100246,
+            "AP": 0.13930399561120393,
+            "ROC_AUC": 0.6945154873543621,
+            "recall": 0.05555555555555555,
+            "FPR": 0.0076726342710997444
+          },
+          {
+            "group": "<2",
+            "n": 250,
+            "positive": 6,
+            "prevalence": 0.024,
+            "AP": 0.28394522144522144,
+            "ROC_AUC": 0.9467213114754098,
+            "recall": 0.5,
+            "FPR": 0.02459016393442623
+          }
+        ],
+        "depth_ppm": [
+          {
+            "group": ">=5000",
+            "n": 386,
+            "positive": 21,
+            "prevalence": 0.054404145077720206,
+            "AP": 0.43533416374780565,
+            "ROC_AUC": 0.9266797129810829,
+            "recall": 0.19047619047619047,
+            "FPR": 0.010958904109589041
+          },
+          {
+            "group": "<1000",
+            "n": 221,
+            "positive": 8,
+            "prevalence": 0.03619909502262444,
+            "AP": 0.2644702079396352,
+            "ROC_AUC": 0.908450704225352,
+            "recall": 0.5,
+            "FPR": 0.04225352112676056
+          },
+          {
+            "group": "1000\u2013<5000",
+            "n": 201,
+            "positive": 16,
+            "prevalence": 0.07960199004975124,
+            "AP": 0.32875630217816326,
+            "ROC_AUC": 0.7297297297297297,
+            "recall": 0.375,
+            "FPR": 0.04864864864864865
+          }
+        ],
+        "transits": [
+          {
+            "group": "4\u20139",
+            "n": 171,
+            "positive": 22,
+            "prevalence": 0.1286549707602339,
+            "AP": 0.36636073105803674,
+            "ROC_AUC": 0.8230628431970715,
+            "recall": 0.4090909090909091,
+            "FPR": 0.10738255033557047
+          },
+          {
+            "group": "2\u20133",
+            "n": 360,
+            "positive": 13,
+            "prevalence": 0.03611111111111111,
+            "AP": 0.11993571628095735,
+            "ROC_AUC": 0.6705830192861894,
+            "recall": 0.0,
+            "FPR": 0.0
+          },
+          {
+            "group": ">=10",
+            "n": 277,
+            "positive": 10,
+            "prevalence": 0.036101083032490974,
+            "AP": 0.42821767200304933,
+            "ROC_AUC": 0.9576779026217229,
+            "recall": 0.5,
+            "FPR": 0.02247191011235955
+          }
+        ],
+        "crowdsap": [
+          {
+            "group": "<.8",
+            "n": 142,
+            "positive": 5,
+            "prevalence": 0.035211267605633804,
+            "AP": 0.2534819734345351,
+            "ROC_AUC": 0.8335766423357663,
+            "recall": 0.0,
+            "FPR": 0.014598540145985401
+          },
+          {
+            "group": ">=.8",
+            "n": 666,
+            "positive": 40,
+            "prevalence": 0.06006006006006006,
+            "AP": 0.31356655212382695,
+            "ROC_AUC": 0.8557507987220447,
+            "recall": 0.35,
+            "FPR": 0.03194888178913738
+          }
+        ],
+        "sector": [
+          {
+            "group": "1\u201317",
+            "n": 284,
+            "positive": 8,
+            "prevalence": 0.028169014084507043,
+            "AP": 0.442386191367933,
+            "ROC_AUC": 0.8645833333333333,
+            "recall": 0.625,
+            "FPR": 0.028985507246376812
+          },
+          {
+            "group": "18\u201334",
+            "n": 254,
+            "positive": 8,
+            "prevalence": 0.031496062992125984,
+            "AP": 0.2735918751854531,
+            "ROC_AUC": 0.8765243902439024,
+            "recall": 0.375,
+            "FPR": 0.04065040650406504
+          },
+          {
+            "group": "35\u201351",
+            "n": 214,
+            "positive": 18,
+            "prevalence": 0.08411214953271028,
+            "AP": 0.5125829997850674,
+            "ROC_AUC": 0.8767006802721089,
+            "recall": 0.2222222222222222,
+            "FPR": 0.01020408163265306
+          },
+          {
+            "group": "52\u201367",
+            "n": 56,
+            "positive": 11,
+            "prevalence": 0.19642857142857142,
+            "AP": 0.4143106253304453,
+            "ROC_AUC": 0.793939393939394,
+            "recall": 0.18181818181818182,
+            "FPR": 0.044444444444444446
+          }
+        ]
+      }
+    }
+  },
+  "uncertainty": {
+    "replicates": 2000,
+    "undefined": 0,
+    "intervals": {
+      "prevalence": {
+        "AP": [
+          0.04084158415841584,
+          0.07178217821782178
+        ],
+        "ROC_AUC": [
+          0.5,
+          0.5
+        ],
+        "FPR": [
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.0,
+          0.0
+        ],
+        "recall_at_precision90": null,
+        "recall_at_precision95": null
+      },
+      "physical": {
+        "AP": [
+          0.06091566667090401,
+          0.11865054121485145
+        ],
+        "ROC_AUC": [
+          0.6313381659535896,
+          0.7462843791378335
+        ],
+        "FPR": [
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.0,
+          0.0
+        ],
+        "recall_at_precision90": null,
+        "recall_at_precision95": null
+      },
+      "logistic": {
+        "AP": [
+          0.2103420702916052,
+          0.46314776862604506
+        ],
+        "ROC_AUC": [
+          0.8203213466905901,
+          0.9187210615986947
+        ],
+        "FPR": [
+          0.01813412852153979,
+          0.04068375117696358
+        ],
+        "recall": [
+          0.15683006535947713,
+          0.4250892857142852
+        ],
+        "recall_at_precision90": null,
+        "recall_at_precision95": null
+      },
+      "lightgbm": {
+        "AP": [
+          0.4794005901782821,
+          0.7756609981147405
+        ],
+        "ROC_AUC": [
+          0.9377067686508084,
+          0.9789806941241634
+        ],
+        "FPR": [
+          0.01319217759793646,
+          0.03462050599201065
+        ],
+        "recall": [
+          0.48075,
+          0.7659574468085106
+        ],
+        "recall_at_precision90": [
+          0.23809523809523808,
+          0.5128378378378377
+        ],
+        "recall_at_precision95": [
+          0.0,
+          0.0
+        ]
+      },
+      "cnn": {
+        "AP": [
+          0.06443773732560112,
+          0.12796782925433703
+        ],
+        "ROC_AUC": [
+          0.6354451741920686,
+          0.7594356420554864
+        ],
+        "FPR": [
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.0,
+          0.0
+        ],
+        "recall_at_precision90": null,
+        "recall_at_precision95": null
+      },
+      "fusion": {
+        "AP": [
+          0.19723458106974318,
+          0.4465720217134322
+        ],
+        "ROC_AUC": [
+          0.7911960903924168,
+          0.9074435844834017
+        ],
+        "FPR": [
+          0.01830005631495418,
+          0.041116792002934686
+        ],
+        "recall": [
+          0.175,
+          0.45239218328840963
+        ],
+        "recall_at_precision90": [
+          0.0,
+          0.0
+        ],
+        "recall_at_precision95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "paired_AP_difference_CI95": {
+      "cnn minus lightgbm": [
+        -0.6776134523658939,
+        -0.3921362539788303
+      ],
+      "fusion minus cnn": [
+        0.11597934041521424,
+        0.34149041866067353
+      ]
+    }
+  },
+  "neural_seed_AP": {
+    "cnn_42": 0.08105744076940187,
+    "cnn_123": 0.11503011327349144,
+    "cnn_2026": 0.08228752824775297,
+    "fusion_42": 0.2947256261052878,
+    "fusion_123": 0.3014009354045358,
+    "fusion_2026": 0.3038265800265241
+  },
+  "wall_seconds": 7.1848652500000005
+}

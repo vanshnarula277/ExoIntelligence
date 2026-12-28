@@ -1,0 +1,76 @@
+{
+  "logistic": [
+    {
+      "config": {
+        "C": 0.1
+      },
+      "validation_AP": 0.3560978186373442
+    },
+    {
+      "config": {
+        "C": 1.0
+      },
+      "validation_AP": 0.42151054672935
+    },
+    {
+      "config": {
+        "C": 10.0
+      },
+      "validation_AP": 0.4521938555909039
+    }
+  ],
+  "lightgbm": [
+    {
+      "config": {
+        "num_leaves": 7,
+        "n_estimators": 100,
+        "min_child_samples": 20
+      },
+      "validation_AP": 0.7559924901210636
+    },
+    {
+      "config": {
+        "num_leaves": 15,
+        "n_estimators": 100,
+        "min_child_samples": 20
+      },
+      "validation_AP": 0.7626402390641268
+    },
+    {
+      "config": {
+        "num_leaves": 15,
+        "n_estimators": 200,
+        "min_child_samples": 20
+      },
+      "validation_AP": 0.7788052401645003
+    }
+  ],
+  "cnn": [
+    {
+      "epochs": 12,
+      "validation_AP": 0.11951354280618481
+    },
+    {
+      "epochs": 24,
+      "validation_AP": 0.10109172738140348
+    },
+    {
+      "epochs": 36,
+      "validation_AP": 0.10908060432540853
+    }
+  ],
+  "fusion": [
+    {
+      "epochs": 12,
+      "validation_AP": 0.3882527242232744
+    },
+    {
+      "epochs": 24,
+      "validation_AP": 0.41986857058542004
+    },
+    {
+      "epochs": 36,
+      "validation_AP": 0.42214749266991003
+    }
+  ]
+}

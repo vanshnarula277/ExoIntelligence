@@ -1,0 +1,19 @@
+uid,split,label,reason
+328063994-2-S11,final,NTP,Insufficient observed transits
+329838443-1-S12,final,NTP,Invalid out-of-transit normalization
+330147511-1-S38,final,NTP,Insufficient out-of-transit cadences
+336208030-1-S26,final,NTP,Insufficient out-of-transit cadences
+340143833-1-S3,final,NTP,Insufficient observed transits
+348717439-1-S27,final,NTP,Insufficient out-of-transit cadences
+348992095-1-S11,final,NTP,Insufficient observed transits
+349160488-1-S37,final,NTP,Insufficient out-of-transit cadences
+350230129-2-S34,final,NTP,Insufficient out-of-transit cadences
+350298948-1-S10,final,NTP,Insufficient observed transits
+353949868-2-S40,final,NTP,Insufficient out-of-transit cadences
+356240274-2-S25,final,NTP,Insufficient out-of-transit cadences
+357372327-1-S16,final,NTP,Insufficient out-of-transit cadences
+358790031-2-S22,final,NTP,Insufficient out-of-transit cadences
+359618989-4-S38,final,NTP,Insufficient out-of-transit cadences
+363468465-1-S37,final,NTP,Insufficient out-of-transit cadences
+365103851-2-S15,final,NTP,Insufficient out-of-transit cadences
+365787759-2-S15,final,EB,Insufficient out-of-transit cadences
