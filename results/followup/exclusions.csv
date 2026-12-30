@@ -1,0 +1,18 @@
+uid,split,label,reason
+240175453-1-S22,reserve,NTP,Insufficient out-of-transit cadences
+244167769-2-S3,reserve,NTP,Insufficient observed transits
+245999208-2-S39,reserve,NTP,Insufficient out-of-transit cadences
+248348545-1-S3,reserve,NTP,Insufficient observed transits
+252668569-2-S17,reserve,NTP,Insufficient out-of-transit cadences
+253762472-1-S13,reserve,NTP,Insufficient observed transits
+254844890-1-S12,reserve,NTP,Insufficient observed transits
+259003868-2-S25,reserve,NTP,Insufficient out-of-transit cadences
+260131665-2-S10,reserve,NTP,Insufficient out-of-transit cadences
+263350818-1-S12,reserve,NTP,Insufficient observed transits
+266769522-2-S3,reserve,NTP,Insufficient out-of-transit cadences
+268718018-2-S30,reserve,NTP,Insufficient out-of-transit cadences
+270491862-1-S40,reserve,NTP,Insufficient out-of-transit cadences
+271594955-1-S11,reserve,NTP,Insufficient observed transits
+273043307-2-S15,reserve,NTP,Insufficient out-of-transit cadences
+273342620-1-S11,reserve,NTP,Insufficient observed transits
+277566482-1-S15,reserve,NTP,Acquisition failed: No sector 15 light curve in original availability screen

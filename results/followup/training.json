@@ -1,0 +1,150 @@
+{
+  "sources": {
+    "benchmark.json": "c0e794f1d4a7d7e9d1f98df28933b70684e108713a669982d775eedb0650715a",
+    "train_repair.py": "4f23bc74fd3db700cac117fa414e8b36bbe20005f320b5383dea76891fd8a3e7",
+    "fit_development.py": "fd6f24f7afaa19ae4bed6487eb777d0fa17b29c7e2079678a23bc79bb9814b03",
+    "data/development_features.csv": "684e024541563d55104072653d5ed8e85c601974516ccfd710d25efdde6b456c",
+    "data/development_views.npz": "2f88166b902aadd170fc595bc849b6207d1de2a0006c2487aea4d8a7146e4d09",
+    "exointelligence/scaling.py": "f344915a63ade34685a2a673ee2b3e8fcb32b2576e02fb6a559cb97cab77f18f",
+    "exointelligence/features.py": "4e3252c1c85d5de526e760748989813d47b053521f4b80b9585c524c588929c6",
+    "exointelligence/neural.py": "d8d571b4627b2bcb5160ec035646fd16ad89dda4e7e2e809fe7825596dbcf1f2",
+    "exointelligence/evaluation.py": "559c06149c9c6c47662509a5406f2034e784aae2298a5a8161874bcf39156dba"
+  },
+  "scales": [
+    0.3798057436943054,
+    0.48649224638938904
+  ],
+  "median_depth": 0.0060490338071057,
+  "models": {
+    "lightgbm": {
+      "choice": 2,
+      "grid": [
+        0.7559924901210636,
+        0.7626402390641268,
+        0.7788052401645003
+      ],
+      "validation_AP": 0.7788052401645003
+    },
+    "view_tree": {
+      "choice": 1,
+      "grid": [
+        0.5988762488322429,
+        0.658979541341981,
+        0.6557053495491645
+      ],
+      "validation_AP": 0.658979541341981
+    },
+    "old_cnn": {
+      "choice": 36,
+      "grid": {
+        "12": 0.11148913502518774,
+        "24": 0.09869173856462368,
+        "36": 0.11198518589200551
+      },
+      "validation_AP": 0.11198518589200551
+    },
+    "old_cnn_12": {
+      "choice": 12,
+      "grid": {
+        "12": 0.11148913502518774,
+        "24": 0.09869173856462368,
+        "36": 0.11198518589200551
+      },
+      "validation_AP": 0.11148913502518774
+    },
+    "old_fusion": {
+      "choice": 36,
+      "grid": {
+        "12": 0.38804960107751424,
+        "24": 0.41924357446424715,
+        "36": 0.42301562395613657
+      },
+      "validation_AP": 0.42301562395613657
+    },
+    "depth_cnn": {
+      "choice": 36,
+      "grid": {
+        "12": 0.6365019114559425,
+        "24": 0.6474244807467217,
+        "36": 0.6607068566538018
+      },
+      "validation_AP": 0.6607068566538018
+    },
+    "depth_cnn_12": {
+      "choice": 12,
+      "grid": {
+        "12": 0.6365019114559425,
+        "24": 0.6474244807467217,
+        "36": 0.6607068566538018
+      },
+      "validation_AP": 0.6365019114559425
+    },
+    "depth_fusion": {
+      "choice": 24,
+      "grid": {
+        "12": 0.8019385088081342,
+        "24": 0.8128154023847372,
+        "36": 0.8087184659779623
+      },
+      "validation_AP": 0.8128154023847372
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "largest_share": [
+    0.4466472265251904,
+    0.49090172065135534
+  ],
+  "weights": {
+    "depth_cnn_123_12.pt": "3d55c90451d6cbffaadbce89a0e8980fe38a16906e6062493e3ff609aec3c4a8",
+    "depth_cnn_123_24.pt": "452c8716ed6a2a6ee3dab30c0fe73c63602419c7f1deac3a80ce9b0ce5057c65",
+    "depth_cnn_123_36.pt": "ddea1d6911ca18b1c0f3f437f928cf87cf118374317d034f73b813c472be8ebf",
+    "depth_cnn_12_cal.joblib": "cd004d8d7c2e993903fc11b7221906b0ffb30dd598ae054e270e30b7fc8e46ca",
+    "depth_cnn_2026_12.pt": "9f669220b96a0abedbcb424768fceaab785df9037d9f49b67232ce736addf5bc",
+    "depth_cnn_2026_24.pt": "1cb76324c7ad58410d5aea02c11fea54f3d74a072af1cb568ab36ad86774d1d7",
+    "depth_cnn_2026_36.pt": "7e70405bc440da944e8a7620930f82d16fdcb1c54d7a81e82de1427df237905d",
+    "depth_cnn_42_12.pt": "a6a1e3b37d1c7a15331d1c640b7bd2105dc6f7b688cd0fdfbdfd51b70fdc6633",
+    "depth_cnn_42_24.pt": "352fe0f34a607107438b46d5e051067a0b64e974f01642493b7627b1b9988968",
+    "depth_cnn_42_36.pt": "e7f02e2759a584adcfe97c42c8e490d2d29fb24a4c69d1110764e5b7ab36e76d",
+    "depth_cnn_cal.joblib": "776af9cc61ac8deb883d36605677beab92995b5c2c35c99961630e19790a4a59",
+    "depth_fusion_123_12.pt": "65ca009efe4a2d2d227192d1eb16871b92d4c10bb2a8a082ba4b42d06d69abef",
+    "depth_fusion_123_24.pt": "db6f2e6d02f6f40d69ceb46211acec14c4f162c08827a6d8cd5be2d78400f641",
+    "depth_fusion_123_36.pt": "79c4bc18cb88da35c4ff5a0f4bf5f85cd400d2ef48c31905f5d96fdefdef6201",
+    "depth_fusion_2026_12.pt": "069d175b98a7826a61ff2d72588cf0dca52914f430bcf883cdc12f816a5f825b",
+    "depth_fusion_2026_24.pt": "8cb16f4a16eb5a0bf6fc9b734ee9287ad56176367ef8b5dd66b3ca84eed6d2dd",
+    "depth_fusion_2026_36.pt": "2c6e16c0a933700ae4d713ceab779b4438bc509d3a1fe56b7cd286e78e7c8632",
+    "depth_fusion_42_12.pt": "0c121e35d254f46d2689f8dfb9cc02ada696138183504c49d8bae1ab0e2cd9cc",
+    "depth_fusion_42_24.pt": "06089fdf8e0f3846b95777c630cf3039ede0861493286165b875c7b832ed0d99",
+    "depth_fusion_42_36.pt": "9cd68e161eef72426a2fba722bf72e595d9a057e51a81ae6e16772d412ad0e3e",
+    "depth_fusion_cal.joblib": "bdf4f3032710f72bef10feef7010f338a94c6fb30b6a365a46151bdb05f7af3c",
+    "lightgbm.joblib": "7bf71d529a9c5ba0a1d636099c5faec4765f7b8e5f46d5e6b602053395ac7489",
+    "lightgbm_cal.joblib": "28b89b793f57ca8eb787c95361e3782b1e81194eba2f263a8378d41e4630c98b",
+    "old_cnn_123_12.pt": "1c0dda710911f1715b17c5c1336705ac911e03482b5d2be3c1b46b170e3373bd",
+    "old_cnn_123_24.pt": "2bfc37d722aca2c0df3b4e23e4fb02bb043b4c47c2f68035a527e48f35d1c10d",
+    "old_cnn_123_36.pt": "b7cbdbacf38caed7523eed058354530a20852b30d6e18cdfa957ced42151c799",
+    "old_cnn_12_cal.joblib": "f7e7a411ab342b5db75f78a735d89cdc73a9b74d4b0ed8465eb798f068bc1a3f",
+    "old_cnn_2026_12.pt": "3cd56ebd164f5dce2a54979fc99bb7004e93b8b29cd8119d0ec09bc37bdf6791",
+    "old_cnn_2026_24.pt": "4d882ce54a934f1bf849ab00a098f340e118311288dae9e16efb0500468e0e37",
+    "old_cnn_2026_36.pt": "9af6b09a1019a64961684db413177347f3ebd79d6bc05047005c245d0011bcb3",
+    "old_cnn_42_12.pt": "4f822a60c357b938eb48353a5a82326ad38eb71c933a81e528799a5a09e4380f",
+    "old_cnn_42_24.pt": "767828bc97541ad7a64b075205c51f0259035f1ddaf523d7cc3014bd9ecb67f9",
+    "old_cnn_42_36.pt": "a1d33f4ca01d4b9453d1b68ff29fe7c5d58469b170eb4232a9fb390a982e9eff",
+    "old_cnn_cal.joblib": "bffdadf1421acb373da85eff4a7ccb7996ea6ba10d326e73f371b1b8b4a52913",
+    "old_fusion_123_12.pt": "76aa554e26ba3187f816eeba61e5c0f4845f73d9b8bdf69f2c201a7fb062770a",
+    "old_fusion_123_24.pt": "bfb81ec74b6b219aae8ccd9ed640e5882ba4b772323bac3697c5fd8e78798ada",
+    "old_fusion_123_36.pt": "ebdf3c02ae6770305d3dc7f81a32343ef6d710db4bdd64500445629909c754dd",
+    "old_fusion_2026_12.pt": "f4283bb1bdcb71e5f2f5035d123da069c43d87d807a3bca5837fb9b29d425602",
+    "old_fusion_2026_24.pt": "7eabffe5d68c6a9b248faf031b100a971c1a6d9d04d6f5598fb9856bb060f7d2",
+    "old_fusion_2026_36.pt": "5739c1f09e33000b09b14db5313aeff7884b25c816eab1a8e460738a5c0a9a7b",
+    "old_fusion_42_12.pt": "a3af841d566b6e6c5a639b4a88e17b6d1b2206cdb6b8b68ea49b41ef22db18e5",
+    "old_fusion_42_24.pt": "a7372fa7c51e9309bade44eab9c757fbd0c5bd9e59167e8b9fe65e447a627399",
+    "old_fusion_42_36.pt": "1fc25a34b7f55dbf249d6d9d4548977a5f16ec404cc0cc5f44c17a8b3df1613c",
+    "old_fusion_cal.joblib": "f95c46592581fed563b52f54d69fddf51bec8767a31c352f3cec40f9b49c1018",
+    "scaler.joblib": "62eb14f6b9298957171f53464792e8424e6f9e568e7b3eb747b3892a774563d6",
+    "view_tree.joblib": "69e945dbfed8febb2f22816fe51a9046baf2e9eb58b39508ad21c5f963e4010b",
+    "view_tree_cal.joblib": "ebd635ce4daebf24f3744968850eb50d2074dee672430d05718d6426a6927c72"
+  }
+}

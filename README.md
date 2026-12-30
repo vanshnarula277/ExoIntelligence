@@ -2,6 +2,14 @@
 
 When TESS flags a periodic dip in a star’s brightness, which events deserve a closer look? This benchmark ranks signals already identified by the TESS Science Processing Operations Center. It compares models trained on phase-folded light curves, measured transit properties, or both.
 
+## Follow-up on 819 additional stars
+
+A single training star accounted for almost half of the squared residuals in a light-curve view. Scaling each event by its measured transit depth with a noise floor raised CNN average precision from **0.0978 to 0.6325** on the same 819 targets. Diagnostic LightGBM ranked highest at 0.7877. The extra gain from adding diagnostics to the corrected CNN remains uncertain.
+
+See the [paired comparison and replication history](FOLLOWUP.md), or run `python check_followup.py` with NumPy and pandas to verify the saved measurements.
+
+## Original benchmark on fold 9
+
 On 808 unseen stellar targets, **LightGBM flagged 46 events at a calibrated probability of 0.5**. Of those, 28 were known or confirmed planets and 18 were false positives. The model missed 17 of the 45 positives.
 
 ## Why average precision?
@@ -21,7 +29,7 @@ Only 5.6% of test targets were positive. A classifier rejecting every event woul
 
 Adding diagnostics to the CNN improved AP by 0.2104 (paired 95% interval 0.1160–0.3415). LightGBM still ranked candidates best here. With just 45 positives, its 95% bootstrap interval for AP was wide, from 0.4794 to 0.7757.
 
-The standalone CNN flagged **zero** candidates at the 0.5 threshold. Extreme flux residuals distorted the scaling of its inputs. Testing a different normalization would require a fresh evaluation before drawing a broader conclusion about CNNs.
+The standalone CNN flagged **zero** candidates at the 0.5 threshold. Extreme flux residuals distorted the scaling of its inputs. That made fusion look especially helpful. The follow-up above revisits this comparison on different stars.
 
 ## How the sample was built
 

@@ -16,3 +16,6 @@ results/DEVELOPMENT_FREEZE.json
 results/development_predictions.csv
 results/independent_final_metrics.json
 .ipynb_checkpoints/
+
+work8/
+work_followup/
